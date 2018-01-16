@@ -1,6 +1,16 @@
 I am using GNS3 for the lab.  
 This way I can seamlessly create the entire infrastructure with a unified tool.  
-The lab DNS server is deployed using a DNS BIND container.  
-   
+  
+    
   
 ![GNS3 Topology](http://hpnouri.free.fr/misc/Selection_003_16_01.jpg)
+
+
+The entire lab is configured from an endhost container CLI (gns3/endhost) with tmux installed for SSH sessions to swarm cluster:  
+  
+![tmux cli](http://hpnouri.free.fr/misc/Selection_004_16_01.jpg) 
+     
+  
+All nodes in the lab are configured to use the local DNS server (deployed using a DNS BIND container):
+
+![dns server](http://hpnouri.free.fr/misc/Selection_005_16_01.jpg)
