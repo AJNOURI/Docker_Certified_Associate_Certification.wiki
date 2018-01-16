@@ -1,26 +1,26 @@
 Make sure domain resolution on all nodes is correctly configured:
 
 ### Manager1
-[root@manager1 ~]# `cat /etc/hosts`
-> 127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4
-> ::1         localhost localhost.localdomain localhost6 localhost6.localdomain6
-
-> 192.168.0.104   manager1.ajnouri.com    manager1
+[root@manager1 ~]# `cat /etc/hosts`  
+> 127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4  
+> ::1         localhost localhost.localdomain localhost6 localhost6.localdomain6  
+  
+> 192.168.0.104   manager1.ajnouri.com    manager1  
 
 ### Worker1
-[root@worker1 ~]# `cat /etc/hosts`
-> 127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4
-> ::1         localhost localhost.localdomain localhost6 localhost6.localdomain6
-
-> 192.168.0.155   worker1.ajnouri.com     worker1
+[root@worker1 ~]# `cat /etc/hosts`  
+> 127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4  
+> ::1         localhost localhost.localdomain localhost6 localhost6.localdomain6  
+  
+> 192.168.0.155   worker1.ajnouri.com     worker1  
 
 ### Worker2
-[root@worker2 ~]# `cat /etc/hosts`
-> 127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4
-> ::1         localhost localhost.localdomain localhost6 localhost6.localdomain6
+[root@worker2 ~]# `cat /etc/hosts`  
+> 127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4  
+> ::1         localhost localhost.localdomain localhost6 localhost6.localdomain6  
+  
 
-
-> 192.168.0.134   worker2.ajnouri.com     worker2
+> 192.168.0.134   worker2.ajnouri.com     worker2  
 
 -------------
 
