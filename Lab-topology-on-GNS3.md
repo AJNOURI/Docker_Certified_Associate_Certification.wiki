@@ -16,3 +16,8 @@ The entire lab is configured from an endhost container CLI (gns3/endhost) with t
 All nodes in the lab are configured to use the local DNS server (deployed using a DNS BIND container):
 
 ![dns server](http://hpnouri.free.fr/misc/Selection_005_16_01.jpg)
+
+
+Web browsing to UCP, DTR, services or to Internet is done on a GUI browser container (gns3/webterm):  
+
+![browsing](http://hpnouri.free.fr/misc/Selection_006_16_01.jpg)
