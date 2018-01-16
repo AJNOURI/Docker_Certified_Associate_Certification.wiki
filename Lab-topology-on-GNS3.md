@@ -1,6 +1,8 @@
 I am using GNS3 for the lab.  
 This way I can seamlessly create the entire infrastructure with a unified tool.  
   
+**Note: **
+_To spare system resources consumed by the lab, except swarm, nodes which run on Vmware VMs, everything else run on containers. _    
     
   
 ![GNS3 Topology](http://hpnouri.free.fr/misc/Selection_003_16_01.jpg)
