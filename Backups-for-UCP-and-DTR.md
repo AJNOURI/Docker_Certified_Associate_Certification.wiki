@@ -43,3 +43,14 @@ Check the resulting backup file:
 
 [root@worker1 ~]# `ls`
 > anaconda-ks.cfg  docker-install-centos.sh  **dtr-backup.tar**
+
+### Restore DTR  
+> docker run \  
+>  -i \  
+>  --rm \  
+>  docker/dtr restore  \  
+>  --ucp-username admin \   
+>  --ucp-password mypass \  
+>  --ucp-url https://manager1.ajnouri.com:443 \  
+>  --ucp-insecure-tls < dtr-backup.tar   
+  
