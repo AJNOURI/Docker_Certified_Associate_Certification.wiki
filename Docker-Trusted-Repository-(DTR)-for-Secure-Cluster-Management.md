@@ -1,3 +1,6 @@
+## Install DTR:
+
+
 [root@worker1 ~]# `docker run -it --rm   docker/dtr install   --ucp-node worker1.ajnouri.com   --ucp-insecure-tls `                                               
 > INFO[0000] Beginning Docker Trusted Registry installation 
 > ucp-url (The UCP URL including domain and port): **https://manager1.ajnouri.com:443**
@@ -58,3 +61,9 @@
 Now you can browse the DTR and apply your trial licence:  
   
 ![dtr browsing](http://hpnouri.free.fr/misc/Selection_007_16_01.jpg)
+
+
+## Remove DTR:
+
+### From UCP web interface:
+![dtr remove](https://github.com/AJNOURI/Docker_Certified_Associate_Certification/blob/master/scripts/Selection_003_21_03.jpg?raw=true)
