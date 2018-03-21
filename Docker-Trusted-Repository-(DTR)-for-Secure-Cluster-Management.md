@@ -66,4 +66,4 @@ Now you can browse the DTR and apply your trial licence:
 ## Remove DTR:
 
 ### From UCP web interface:
-![dtr remove](https://github.com/AJNOURI/Docker_Certified_Associate_Certification/blob/master/scripts/Selection_003_21_03.jpg?raw=true)
+![dtr remove](http://hpnouri.free.fr/misc/Selection_003_21_03.jpg)
