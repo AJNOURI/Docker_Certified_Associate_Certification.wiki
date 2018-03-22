@@ -1,3 +1,5 @@
+## Install UCP:
+
 Make sure domain resolution on all nodes is correctly configured:
 
 ### Manager1
@@ -69,3 +71,7 @@ Make sure domain resolution on all nodes is correctly configured:
 > INFO[0041] Password: (your admin password)              
 > [root@manager1 ~]# 
 > 
+
+## Uninstall UCP:
+
+`docker container run --rm -it -v /var/run/docker.sock:/var/run/docker.sock --name ucp docker/ucp:2.2.4 uninstall-ucp --interactive`
