@@ -1,31 +1,7 @@
 ## Install UCP:
-
-Make sure domain resolution on all nodes is correctly configured:
-
-### Manager1
-[root@manager1 ~]# `cat /etc/hosts`  
-> 127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4  
-> ::1         localhost localhost.localdomain localhost6 localhost6.localdomain6  
   
-> 192.168.0.104   manager1.ajnouri.com    manager1  
-
-### Worker1
-[root@worker1 ~]# `cat /etc/hosts`  
-> 127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4  
-> ::1         localhost localhost.localdomain localhost6 localhost6.localdomain6  
-  
-> 192.168.0.155   worker1.ajnouri.com     worker1  
-
-### Worker2
-[root@worker2 ~]# `cat /etc/hosts`  
-> 127.0.0.1   localhost localhost.localdomain localhost4 localhost4.localdomain4  
-> ::1         localhost localhost.localdomain localhost6 localhost6.localdomain6  
-  
-
-> 192.168.0.134   worker2.ajnouri.com     worker2  
-
--------------
-
+Make sure domain resolution on all cluster nodes is correctly configured.
+   
 [root@manager1 ~]# `docker container run --rm -it --name ucp -v /var/run/docker.sock:/var/run/docker.sock docker/ucp:2.2.4 install --host-address 192.168.0.104 --interactive`
 
 > Unable to find image 'docker/ucp:2.2.4' locally
@@ -71,6 +47,11 @@ Make sure domain resolution on all nodes is correctly configured:
 > INFO[0041] Password: (your admin password)              
 > [root@manager1 ~]# 
 > 
+
+Now, browse your ucp node. In my case, _**https://ucp.ajnouri.com**_  
+
+![](http://hpnouri.free.fr/misc/Selection_001_22_03.jpg)
+  
 
 ## Uninstall UCP:
 
