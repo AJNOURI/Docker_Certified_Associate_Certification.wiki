@@ -15,14 +15,17 @@ The entire lab is configured from an endhost container CLI (gns3/endhost) with t
 ![tmux cli](http://hpnouri.free.fr/misc/Selection_004_16_01.jpg) 
   
   
-To browse UCP/DTR and your web services, you can access your nodes from your host or deploy a Firefox GUI container 
+To browse UCP/DTR, your web services or Internet, you can access your nodes from your host or deploy a Firefox GUI container 
+   
+  
+![](https://camo.githubusercontent.com/0855ef5e793b89b9c643836f18ec154ea20d6d38/687474703a2f2f68706e6f7572692e667265652e66722f6d6973632f53656c656374696f6e5f3030365f31365f30312e6a7067)
      
-### **DNS server for name resolution**:  
+### **a)- DNS server for name resolution**:  
 All nodes in the lab are configured to use the local DNS server (deployed using a DNS BIND container):
 
 ![dns server](http://hpnouri.free.fr/misc/Selection_005_16_01.jpg)
 
-### **Local host resolution**:  
+### **b)- Local host resolution**:  
 If you don't want to deploy entire DNS server, you still can add the necessary host resolutions on all nodes in the cluster :    
   
 _**/etc/hosts:**_  
