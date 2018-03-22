@@ -74,8 +74,9 @@ Make sure domain resolution on all nodes is correctly configured:
 
 ## Uninstall UCP:
 
-`docker container run --rm -it -v /var/run/docker.sock:/var/run/docker.sock --name ucp docker/ucp:2.2.4 uninstall-ucp --interactive`
-> INFO[0000] Your engine version 17.12.0-ce, build c97c6d6 (3.10.0-693.11.6.el7.x86_64) is compatible 
-> INFO[0000] We're about to uninstall from this swarm cluster. UCP ID: nrfmr3mxr56ov64k1mt4cfuar 
-> Do you want to proceed with the uninstall? (y/n): yes
-> INFO[0000] Uninstalling UCP on each node... 
+`docker container run --rm -it -v /var/run/docker.sock:/var/run/docker.sock --name ucp docker/ucp:2.2.4 uninstall-ucp --interactive`  
+> INFO[0000] Your engine version 17.12.0-ce, build c97c6d6 (3.10.0-693.11.6.el7.x86_64) is compatible   
+> INFO[0000] We're about to uninstall from this swarm cluster. UCP ID: nrfmr3mxr56ov64k1mt4cfuar    
+> Do you want to proceed with the uninstall? (y/n): yes     
+> INFO[0000] Uninstalling UCP on each node...      
+  
