@@ -1,6 +1,5 @@
 ## From UCP:  
   
-[uninstall-dtr](https://hpnouri.free.fr/misc/Selection_003_21_03.jpg)
 ![](http://hpnouri.free.fr/misc/Selection_003_21_03.jpg)
 
 
