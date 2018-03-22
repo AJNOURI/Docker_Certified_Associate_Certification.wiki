@@ -13,13 +13,26 @@ _To spare system resources consumed by the lab, except swarm, nodes which run on
 The entire lab is configured from an endhost container CLI (gns3/endhost) with tmux installed for SSH sessions to swarm cluster:  
   
 ![tmux cli](http://hpnouri.free.fr/misc/Selection_004_16_01.jpg) 
-     
   
+  
+To browse UCP/DTR and your web services, you can access your nodes from your host or deploy a Firefox GUI container 
+     
+### **DNS server for name resolution**:  
 All nodes in the lab are configured to use the local DNS server (deployed using a DNS BIND container):
 
 ![dns server](http://hpnouri.free.fr/misc/Selection_005_16_01.jpg)
 
+### **Local host resolution**:  
+If you don't want to deploy entire DNS server, you still can add the necessary host resolutions on all nodes in the cluster :    
+  
+_**/etc/hosts:**_  
+```
+192.168.0.104 manager1.ajnouri.com manager1  
+192.168.0.104 ucp.ajnouri.com ucp  
+192.168.0.155 worker1.ajnouri.com worker1  
+192.168.0.155 dtr.ajnouri.com dtr  
+192.168.0.134 worker2.ajnouri.com worker2  
+```
+  
+   
 
-Web browsing to UCP, DTR, services or to Internet is done on a GUI browser container (gns3/webterm):  
-
-![browsing](http://hpnouri.free.fr/misc/Selection_006_16_01.jpg)
